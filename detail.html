@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detail Kost - KostMalangHub</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <style>
+        .facility-icon {
+            background-color: #f0fdf4;
+            color: #28A745;
+        }
+        .gallery-thumbnail:hover {
+            border: 2px solid #28A745;
+        }
+    </style>
+</head>
+<body class="font-poppins bg-gray-50">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-sm">
+        <div class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <div class="flex items-center space-x-2">
+                <i data-feather="home" class="text-green-600"></i>
+                <span class="text-xl font-bold text-green-600">KostMalangHub</span>
+            </div>
+            <div class="hidden md:flex space-x-6">
+                <a href="index.html" class="text-gray-700 hover:text-green-600 font-medium">Beranda</a>
+                <a href="tentang.html" class="text-gray-700 hover:text-green-600 font-medium">Tentang</a>
+                <a href="laporan.html" class="text-gray-700 hover:text-green-600 font-medium">Laporan</a>
+            </div>
+            <button class="md:hidden">
+                <i data-feather="menu"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <div class="container mx-auto px-4 py-8">
+        <!-- Back Button -->
+        <a href="index.html" class="inline-flex items-center text-green-600 hover:text-green-700 mb-6">
+            <i data-feather="arrow-left" class="w-5 h-5 mr-1"></i> Kembali ke hasil pencarian
+        </a>
+
+        <!-- Kost Header -->
+        <div class="bg-white rounded-xl shadow-md overflow-hidden mb-8">
+            <div class="relative">
+                <img src="http://static.photos/house/1200x630/101" alt="Kost Putra Anggrek 1" class="w-full h-64 md:h-80 object-cover">
+                <div class="absolute top-4 left-4 bg-red-500 text-white text-sm px-3 py-1 rounded-full">
+                    Promo 20%
+                </div>
+                <div class="absolute top-4 right-4 bg-white text-green-600 text-sm px-3 py-1 rounded-full font-bold">
+                    <i data-feather="star" class="inline w-4 h-4 align-text-top"></i> 4.8 (128 Review)
+                </div>
+            </div>
+            
+            <div class="p-6 md:p-8">
+                <div class="flex flex-col md:flex-row md:items-start md:justify-between">
+                    <div class="mb-4 md:mb-0">
+                        <h1 class="text-2xl md:text-3xl font-bold text-gray-800 mb-2">Kost Putra Anggrek 1</h1>
+                        <div class="flex items-center text-gray-600 mb-4">
+                            <i data-feather="map-pin" class="w-5 h-5 mr-1"></i>
+                            <span>Jl. Anggrek No.1, Lowokwaru, Malang - Dekat Universitas Brawijaya</span>
+                        </div>
+                        <span class="bg-green-100 text-green-800 text-sm px-3 py-1 rounded-full">Kost Putra</span>
+                    </div>
+                    
+                    <div class="bg-gray-100 p-4 rounded-lg">
+                        <div class="flex items-center mb-2">
+                            <span class="text-red-500 text-lg line-through mr-2">Rp1.800.000</span>
+                            <span class="font-bold text-2xl">Rp1.440.000</span>
+                        </div>
+                        <span class="text-gray-500 block mb-4">/bulan (promo hingga 30 Oktober 2023)</span>
+                        <a href="https://wa.me/6281234567890" target="_blank" class="block w-full bg-green-600 hover:bg-green-700 text-white py-3 rounded-lg font-medium text-center">
+                            Hubungi Pemilik
+                        </a>
+</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Gallery & Main Info -->
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 mb-8">
+            <!-- Gallery -->
+            <div class="lg:col-span-2">
+                <h2 class="text-xl font-bold text-gray-800 mb-4">Galeri Foto</h2>
+                <div class="grid grid-cols-2 md:grid-cols-3 gap-4 mb-4">
+                    <div class="aspect-w-16 aspect-h-9">
+                        <img src="http://static.photos/house/640x360/101" alt="Kamar" class="w-full h-full object-cover rounded-lg gallery-thumbnail cursor-pointer">
+                    </div>
+                    <div class="aspect-w-16 aspect-h-9">
+                        <img src="http://static.photos/house/640x360/102" alt="Kamar Mandi" class="w-full h-full object-cover rounded-lg gallery-thumbnail cursor-pointer">
+                    </div>
+                    <div class="aspect-w-16 aspect-h-9">
+                        <img src="http://static.photos/house/640x360/103" alt="Dapur Bersama" class="w-full h-full object-cover rounded-lg gallery-thumbnail cursor-pointer">
+                    </div>
+                    <div class="aspect-w-16 aspect-h-9">
+                        <img src="http://static.photos/house/640x360/104" alt="Parkiran" class="w-full h-full object-cover rounded-lg gallery-thumbnail cursor-pointer">
+                    </div>
+                    <div class="aspect-w-16 aspect-h-9">
+                        <img src="http://static.photos/house/640x360/105" alt="Ruang Tamu" class="w-full h-full object-cover rounded-lg gallery-thumbnail cursor-pointer">
+                    </div>
+                    <div class="aspect-w-16 aspect-h-9">
+                        <img src="http://static.photos/house/640x360/106" alt="Lokasi" class="w-full h-full object-cover rounded-lg gallery-thumbnail cursor-pointer">
+                    </div>
+                </div>
+                <button class="text-green-600 hover:text-green-700 font-medium flex items-center">
+                    <i data-feather="image" class="w-4 h-4 mr-1"></i> Lihat semua foto
+                </button>
+            </div>
+            
+            <!-- Quick Facts -->
+            <div>
+                <h2 class="text-xl font-bold text-gray-800 mb-4">Informasi Cepat</h2>
+                <div class="bg-white rounded-xl shadow-sm p-6">
+                    <div class="space-y-4">
+                        <div class="flex items-center">
+                            <div class="bg-green-100 p-2 rounded-full mr-3">
+                                <i data-feather="home" class="text-green-600 w-5 h-5"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-medium text-gray-500">Tipe Kost</h4>
+                                <p>Putra (Khusus laki-laki)</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-center">
+                            <div class="bg-green-100 p-2 rounded-full mr-3">
+                                <i data-feather="dollar-sign" class="text-green-600 w-5 h-5"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-medium text-gray-500">Harga</h4>
+                                <p>Rp1.440.000/bulan (Normal Rp1.800.000)</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-center">
+                            <div class="bg-green-100 p-2 rounded-full mr-3">
+                                <i data-feather="check-circle" class="text-green-600 w-5 h-5"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-medium text-gray-500">Kamar Tersedia</h4>
+                                <p>3 dari 15 kamar</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-center">
+                            <div class="bg-green-100 p-2 rounded-full mr-3">
+                                <i data-feather="clock" class="text-green-600 w-5 h-5"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-medium text-gray-500">Durasi Sewa</h4>
+                                <p>Minimal 6 bulan</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-center">
+                            <div class="bg-green-100 p-2 rounded-full mr-3">
+                                <i data-feather="users" class="text-green-600 w-5 h-5"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-medium text-gray-500">Kapasitas</h4>
+                                <p>1 orang/kamar</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="mt-6 pt-6 border-t border-gray-200">
+                        <h4 class="font-bold text-gray-800 mb-3">Fasilitas Kamar</h4>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="facility-icon text-sm px-3 py-1 rounded-full flex items-center">
+                                <i data-feather="wifi" class="w-4 h-4 mr-1"></i> WiFi
+                            </span>
+                            <span class="facility-icon text-sm px-3 py-1 rounded-full flex items-center">
+                                <i data-feather="tv" class="w-4 h-4 mr-1"></i> TV
+                            </span>
+                            <span class="facility-icon text-sm px-3 py-1 rounded-full flex items-center">
+                                <i data-feather="droplet" class="w-4 h-4 mr-1"></i> Kamar Mandi Dalam
+                            </span>
+                            <span class="facility-icon text-sm px-3 py-1 rounded-full flex items-center">
+                                <i data-feather="bed" class="w-4 h-4 mr-1"></i> Kasur
+                            </span>
+                            <span class="facility-icon text-sm px-3 py-1 rounded-full flex items-center">
+                                <i data-feather="lock" class="w-4 h-4 mr-1"></i> Lemari
+                            </span>
+                            <span class="facility-icon text-sm px-3 py-1 rounded-full flex items-center">
+                                <i data-feather="key" class="w-4 h-4 mr-1"></i> Kunci Kamar
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Description & Features -->
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 mb-8">
+            <!-- Main Description -->
+            <div class="lg:col-span-2">
+                <div class="bg-white rounded-xl shadow-sm p-6 mb-6">
+                    <h2 class="text-xl font-bold text-gray-800 mb-4">Deskripsi Kost</h2>
+                    <p class="text-gray-700 mb-4">
+                        Kost Putra Anggrek 1 terletak di lokasi strategis dekat Universitas Brawijaya, Malang. 
+                        Kost ini sangat cocok untuk mahasiswa dengan suasana yang nyaman dan lingkungan yang aman.
+                    </p>
+                    <p class="text-gray-700 mb-4">
+                        Setiap kamar dilengkapi dengan tempat tidur, lemari pakaian, meja belajar, dan akses WiFi cepat. 
+                        Kamar mandi dalam dengan air panas tersedia di setiap kamar.
+                    </p>
+                    <p class="text-gray-700">
+                        Fasilitas bersama termasuk dapur, ruang tamu, tempat parkir motor yang luas, dan mesin cuci. 
+                        Lingkungan kost terjaga kebersihannya dengan petugas kebersihan yang rutin membersihkan area bersama.
+                    </p>
+                </div>
+                
+                <div class="bg-white rounded-xl shadow-sm p-6">
+                    <h2 class="text-xl font-bold text-gray-800 mb-4">Fasilitas Bersama</h2>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <div class="flex items-center">
+                            <i data-feather="check" class="text-green-600 w-5 h-5 mr-2"></i>
+                            <span>Dapur Bersama</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i data-feather="check" class="text-green-600 w-5 h-5 mr-2"></i>
+                            <span>Ruang Tamu</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i data-feather="check" class="text-green-600 w-5 h-5 mr-2"></i>
+                            <span>Parkir Motor</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i data-feather="check" class="text-green-600 w-5 h-5 mr-2"></i>
+                            <span>Mesin Cuci</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i data-feather="check" class="text-green-600 w-5 h-5 mr-2"></i>
+                            <span>Air Minum Galon</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i data-feather="check" class="text-green-600 w-5 h-5 mr-2"></i>
+                            <span>Security CCTV</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i data-feather="check" class="text-green-600 w-5 h-5 mr-2"></i>
+                            <span>Kebersihan Rutin</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i data-feather="check" class="text-green-600 w-5 h-5 mr-2"></i>
+                            <span>Area Merokok</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Rules & Contact -->
+            <div>
+                <div class="bg-white rounded-xl shadow-sm p-6 mb-6">
+                    <h2 class="text-xl font-bold text-gray-800 mb-4">Peraturan Kost</h2>
+                    <div class="space-y-3">
+                        <div class="flex items-start">
+                            <i data-feather="alert-circle" class="text-red-500 w-5 h-5 mt-0.5 mr-2"></i>
+                            <span>Dilarang membawa tamu masuk ke kamar</span>
+                        </div>
+                        <div class="flex items-start">
+                            <i data-feather="alert-circle" class="text-red-500 w-5 h-5 mt-0.5 mr-2"></i>
+                            <span>Tamu hanya diperbolehkan di ruang tamu hingga pukul 21.00</span>
+                        </div>
+                        <div class="flex items-start">
+                            <i data-feather="alert-circle" class="text-red-500 w-5 h-5 mt-0.5 mr-2"></i>
+                            <span>Tidak boleh membawa hewan peliharaan</span>
+                        </div>
+                        <div class="flex items-start">
+                            <i data-feather="alert-circle" class="text-red-500 w-5 h-5 mt-0.5 mr-2"></i>
+                            <span>Jam malam pukul 23.00 (pintu kost dikunci)</span>
+                        </div>
+                        <div class="flex items-start">
+                            <i data-feather="alert-circle" class="text-red-500 w-5 h-5 mt-0.5 mr-2"></i>
+                            <span>Dilarang mengadakan pesta di dalam kamar</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-white rounded-xl shadow-sm p-6">
+                    <h2 class="text-xl font-bold text-gray-800 mb-4">Hubungi Pemilik</h2>
+                    <div class="flex items-center mb-4">
+                        <img src="http://static.photos/people/200x200/1" alt="Pemilik Kost" class="w-12 h-12 rounded-full mr-3">
+                        <div>
+                            <h4 class="font-medium">Bapak Budi Santoso</h4>
+                            <p class="text-gray-600 text-sm">Pemilik sejak 2015</p>
+                        </div>
+                    </div>
+                    
+                    <div class="space-y-3">
+                        <div class="flex items-center">
+                            <i data-feather="phone" class="text-gray-500 w-5 h-5 mr-2"></i>
+                            <span>0812 3456 7890</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i data-feather="mail" class="text-gray-500 w-5 h-5 mr-2"></i>
+                            <span>budi.santoso@example.com</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i data-feather="clock" class="text-gray-500 w-5 h-5 mr-2"></i>
+                            <span>Jam respon cepat: 08.00 - 21.00 WIB</span>
+                        </div>
+                    </div>
+                    
+                    <button class="w-full bg-green-600 hover:bg-green-700 text-white py-3 rounded-lg font-medium mt-6">
+                        <i data-feather="message-circle" class="inline w-5 h-5 mr-1"></i> Chat via WhatsApp
+                    </button>
+                </div>
+            </div>
+        </div>
+<!-- Reviews -->
+        <div class="bg-white rounded-xl shadow-sm p-6">
+            <div class="flex justify-between items-center mb-6">
+                <h2 class="text-xl font-bold text-gray-800">Ulasan (128)</h2>
+                <button class="text-green-600 hover:text-green-700 font-medium flex items-center">
+                    <i data-feather="edit" class="w-4 h-4 mr-1"></i> Tulis Ulasan
+                </button>
+            </div>
+            
+            <div class="space-y-6">
+                <!-- Review 1 -->
+                <div class="border-b border-gray-200 pb-6">
+                    <div class="flex items-center mb-3">
+                        <img src="http://static.photos/people/200x200/2" alt="User" class="w-10 h-10 rounded-full mr-3">
+                        <div>
+                            <h4 class="font-medium">Andi Wijaya</h4>
+                            <div class="flex items-center">
+                                <div class="flex text-yellow-400 mr-2">
+                                    <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                                    <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                                    <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                                    <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                                    <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                                </div>
+                                <span class="text-gray-500 text-sm">2 minggu lalu</span>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="text-gray-700">
+                        Kostnya nyaman dan bersih. Lokasi strategis dekat kampus. Parkir luas dan ada wifi kencang. Pemiliknya ramah dan responsif. Recommended!
+                    </p>
+                </div>
+                
+                <!-- Review 2 -->
+                <div class="border-b border-gray-200 pb-6">
+                    <div class="flex items-center mb-3">
+                        <img src="http://static.photos/people/200x200/3" alt="User" class="w-10 h-10 rounded-full mr-3">
+                        <div>
+                            <h4 class="font-medium">Budi Setiawan</h4>
+                            <div class="flex items-center">
+                                <div class="flex text-yellow-400 mr-2">
+                                    <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                                    <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                                    <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                                    <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                                    <i data-feather="star" class="w-4 h-4"></i>
+                                </div>
+                                <span class="text-gray-500 text-sm">1 bulan lalu</span>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="text-gray-700">
+                        Fasilitas lengkap sesuai harga. Kamar mandi dalam dengan air panas. Hanya saja kadang air kurang lancar di jam sibuk. Tapi secara keseluruhan oke.
+                    </p>
+                </div>
+                
+                <!-- Review 3 -->
+                <div>
+                    <div class="flex items-center mb-3">
+                        <img src="http://static.photos/people/200x200/4" alt="User" class="w-10 h-10 rounded-full mr-3">
+                        <div>
+                            <h4 class="font-medium">Cahyo Purnomo</h4>
+                            <div class="flex items-center">
+                                <div class="flex text-yellow-400 mr-2">
+                                    <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                                    <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                                    <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                                    <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                                    <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                                </div>
+                                <span class="text-gray-500 text-sm">2 bulan lalu</span>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="text-gray-700">
+                        Sudah 2 tahun tinggal di sini. Lingkungannya nyaman dan aman. Ada paket kebersihan kamar seminggu sekali. Penghuni kostnya juga baik-baik.
+                    </p>
+                </div>
+            </div>
+            
+            <button class="w-full mt-6 py-3 border border-green-600 text-green-600 hover:bg-green-50 rounded-lg font-medium">
+                Lihat Semua Ulasan
+            </button>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-gray-300 py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-3 gap-8">
+                <div>
+                    <div class="flex items-center space-x-2 mb-4">
+                        <i data-feather="home" class="text-green-500"></i>
+                        <span class="text-xl font-bold text-white">KostMalangHub</span>
+                    </div>
+                    <p class="mb-4">Sistem pendataan kost digital untuk Kota Malang yang menyediakan informasi lengkap dan akurat tentang kualitas dan aksesibilitas kost.</p>
+                    <div class="flex space-x-4">
+                        <a href="#"><i data-feather="facebook" class="hover:text-white"></i></a>
+                        <a href="#"><i data-feather="twitter" class="hover:text-white"></i></a>
+                        <a href="#"><i data-feather="instagram" class="hover:text-white"></i></a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h4 class="font-bold text-white mb-4">Navigasi</h4>
+                    <ul class="space-y-2">
+                        <li><a href="index.html" class="hover:text-white">Beranda</a></li>
+                        <li><a href="#" class="hover:text-white">Tentang Sistem</a></li>
+                        <li><a href="#" class="hover:text-white">Admin Panel</a></li>
+                        <li><a href="#" class="hover:text-white">Laporan Statistik</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="font-bold text-white mb-4">Kontak</h4>
+                    <ul class="space-y-2">
+                        <li class="flex items-center">
+                            <i data-feather="mail" class="w-4 h-4 mr-2"></i>
+                            <a href="#" class="hover:text-white">info@kostmalanghub.com</a>
+                        </li>
+                        <li class="flex items-center">
+                            <i data-feather="phone" class="w-4 h-4 mr-2"></i>
+                            <span>+62 812 3456 7890</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i data-feather="map-pin" class="w-4 h-4 mr-2"></i>
+                            <span>Universitas Brawijaya, Malang</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-700 mt-8 pt-8 text-center text-sm">
+                <p>© 2023 KostMalangHub. Data Pendataan Kost Kota Malang.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        feather.replace();
+    </script>
+</body>
+</html>
